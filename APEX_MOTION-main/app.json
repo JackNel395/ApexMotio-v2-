@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Apex Motion",
+    "slug": "my-goals",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo4.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo4.png",
+        "backgroundColor": "#050304"
+      },
+      "package": "com.jack_nel_rebias.apexmotion"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/logo4.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logo4.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#050304"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "jack_nel_rebias",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "eb301ac4-6476-4682-90d7-4558f3aab418"
+      }
+    }
+  }
+}
